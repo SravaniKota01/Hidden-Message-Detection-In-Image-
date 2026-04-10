@@ -1,0 +1,24 @@
+
+
+body {
+    text-align: center;
+    font-family: Arial;
+
+    background-image: url("img.png");
+    background-size: cover;       /* makes image cover full page */
+    background-repeat: no-repeat; /* stops image repeating */
+    background-position: center;  /* keeps image centered */
+    background-attachment: fixed; /* optional: keeps background fixed */
+
+    margin: 0;
+    height: 100vh;
+}
+
+h2, h3 {
+    color: black;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+}

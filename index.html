@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Secure Image Steganography</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Secure Image Steganography</h1>
+<h2>Hide Message</h2>
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="image" required><br><br>
+    <input type="text" name="message" placeholder="Enter Message" required>
+    <input type="password" name="password" placeholder="Enter Password" required>
+    <button type="submit" name="hide">Hide</button>
+</form>
+
+<hr>
+
+<h2>Extract Message</h2>
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="image" required><br><br>
+    <input type="password" name="password" placeholder="Enter Password" required>
+    <button type="submit" name="extract">Extract</button>
+</form>
+
+{% if result %}
+    <h3>{{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
